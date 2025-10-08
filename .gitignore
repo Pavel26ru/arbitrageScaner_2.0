@@ -1,0 +1,27 @@
+# Local environment variables
+.env
+.env.*
+!.env.example
+
+# IDE configuration files
+.idea/
+*.iml
+
+# Documentation files that are not part of the final project presentation
+ARCHITECTURE.md
+RECOMMENDATIONS.md
+
+# Go build artifacts
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+
+# Output of 'go build'
+/arbitrajScaner_2.0
+/main
+
+# Empty directories
+pkg/
+web/
